@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://slamby-xt.github.io/usa-cookie/sitemap.xml
