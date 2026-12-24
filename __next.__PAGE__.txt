@@ -1,24 +1,25 @@
 2:"$Sreact.fragment"
-3:"/usa-cookie/_next/static/chunks/1fd5via6viq8q.js"
-4:"/usa-cookie/_next/static/chunks/35oskcsji4jiy.js"
+3:"/usa-cookie/_next/static/chunks/37p014hkeb6i6.js"
+4:"/usa-cookie/_next/static/chunks/2if-v9wny7m_q.js"
 5:I[4860,["$3","$4"],"WavingFlag"]
 6:I[49551,["$3","$4"],"BiteCookie"]
-7:I[31805,["$3","$4"],"StockBar"]
-8:I[95576,["$3","$4"],"Catalog"]
-9:"/usa-cookie/_next/static/chunks/12zzghlqdi8c5.js"
-a:I[97367,["$9"],"OutletBoundary"]
-b:"$Sreact.suspense"
-f:"ViewportBoundary"
-10:I[97367,["$9"],"$f"]
-11:"MetadataBoundary"
-12:I[97367,["$9"],"$11"]
-13:I[27201,["$9"],"IconMark"]
-e:X
-1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[[["$","div",null,{"className":"grid min-h-[calc(100cqh-2px)] grid-rows-[1fr_auto]","children":[["$","div",null,{"className":"wrap grid content-evenly items-center gap-x-10 gap-y-3 py-4 text-center lg:grid-cols-[1.1fr_1fr] lg:content-center lg:text-left","children":[["$","div",null,{"className":"relative lg:order-2","children":[["$","$L5",null,{"className":"opacity-45 absolute inset-x-0 top-0 bottom-12 -z-10 lg:inset-x-[-5%] lg:top-[6%] lg:bottom-20"}],["$","$L6",null,{}]]}],["$","div",null,{"children":[["$","h1",null,{"className":"text-[clamp(2rem,11vw,4rem)] leading-none text-shadow-[0_0_40px_rgb(201_44_64/0.75)] lg:text-[clamp(3rem,min(6vw,13dvh),5.5rem)]","children":"USA Cookie"}],["$","p",null,{"lang":"en","className":"mt-3 font-display text-[clamp(0.8rem,3.7vw,1.15rem)] font-semibold text-accent lg:mt-5 lg:text-2xl","children":"Digital cookies №1"}],["$","p",null,{"className":"mx-auto mt-2 max-w-md leading-snug text-muted lg:mx-0 lg:mt-4 lg:text-lg lg:leading-relaxed","children":"Лучшие Cookie в USA"}]]}]]}],["$","$L7",null,{"builtAt":1798094342108}]]}],["$","$L8",null,{}]],[["$","script","script-0",{"src":"/usa-cookie/_next/static/chunks/35oskcsji4jiy.js","async":true}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$e"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#081c3b"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"USA Cookie: цифровые товары для игроков"}],["$","meta","1",{"name":"description","content":"Авторские гайды, UI-пресеты, коллекции и дизайны для команд."}],["$","link","2",{"rel":"canonical","href":"https://slamby-xt.github.io/usa-cookie/"}],["$","meta","3",{"property":"og:title","content":"USA Cookie: цифровые товары для игроков"}],["$","meta","4",{"property":"og:description","content":"Авторские гайды, UI-пресеты, коллекции и дизайны для команд."}],["$","meta","5",{"property":"og:url","content":"https://slamby-xt.github.io/usa-cookie/"}],["$","meta","6",{"property":"og:site_name","content":"USA Cookie"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://slamby-xt.github.io/usa-cookie/opengraph-image"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"USA Cookie: цифровые товары для игроков"}],["$","meta","12",{"name":"twitter:description","content":"Авторские гайды, UI-пресеты, коллекции и дизайны для команд."}],["$","meta","13",{"name":"twitter:image","content":"https://slamby-xt.github.io/usa-cookie/opengraph-image"}],["$","link","14",{"rel":"icon","href":"/usa-cookie/icon.svg?icon.2tk2e2q1hdits.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$e"}},"u":"$@15","b":"a18_TXOfbVcFJc2nA68hj"}
-c:null
-15:true
-e:300
-e:C
-14:"$undefined"
-d:"$undefined"
+7:I[33499,["$3","$4"],"T"]
+8:I[31805,["$3","$4"],"StockBar"]
+9:I[95576,["$3","$4"],"Catalog"]
+a:"/usa-cookie/_next/static/chunks/12zzghlqdi8c5.js"
+b:I[97367,["$a"],"OutletBoundary"]
+c:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$a"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$a"],"$12"]
+14:I[27201,["$a"],"IconMark"]
+f:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[[["$","div",null,{"className":"grid min-h-[calc(100cqh-2px)] grid-rows-[1fr_auto]","children":[["$","div",null,{"className":"wrap grid content-evenly items-center gap-x-10 gap-y-3 py-4 text-center lg:grid-cols-[1fr_1.1fr] lg:content-center lg:text-left","children":[["$","div",null,{"className":"relative lg:order-2","children":[["$","$L5",null,{"className":"opacity-45 absolute inset-x-0 top-0 bottom-12 -z-10 lg:inset-x-[-5%] lg:top-[6%] lg:bottom-20"}],["$","$L6",null,{}]]}],["$","div",null,{"children":[["$","h1",null,{"className":"text-[clamp(3.5rem,19vw,6.5rem)] uppercase lg:text-[clamp(5rem,min(12vw,24dvh),11rem)] lg:leading-[0.88]","children":"USA Cookie"}],["$","span",null,{"className":"mx-auto mt-3 block h-1.5 w-24 bg-[linear-gradient(to_right,var(--color-red-bright)_0_50%,var(--color-milk)_50%_75%,var(--color-accent)_75%)] lg:mx-0 lg:mt-5","aria-hidden":"true"}],["$","p",null,{"lang":"en","className":"mt-3 text-[clamp(1.05rem,4.6vw,1.4rem)] font-semibold text-accent lg:text-3xl","children":"Digital cookies №1"}],["$","p",null,{"className":"mx-auto mt-2 max-w-md leading-snug text-muted lg:mx-0 lg:mt-4 lg:text-lg lg:leading-relaxed","children":["$","$L7",null,{"ru":"Лучшие Cookie в USA","en":"The best cookies in the USA"}]}]]}]]}],["$","$L8",null,{"builtAt":1798099543413}]]}],["$","$L9",null,{}]],[["$","script","script-0",{"src":"/usa-cookie/_next/static/chunks/2if-v9wny7m_q.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$f"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#081c3b"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"USA Cookie: игра про печенье"}],["$","meta","1",{"name":"description","content":"Сайт нашей игры про печенье: новогодний ивент и предметы."}],["$","link","2",{"rel":"canonical","href":"https://slamby-xt.github.io/usa-cookie/"}],["$","meta","3",{"property":"og:title","content":"USA Cookie: игра про печенье"}],["$","meta","4",{"property":"og:description","content":"Сайт нашей игры про печенье: новогодний ивент и предметы."}],["$","meta","5",{"property":"og:url","content":"https://slamby-xt.github.io/usa-cookie/"}],["$","meta","6",{"property":"og:site_name","content":"USA Cookie"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://slamby-xt.github.io/usa-cookie/opengraph-image"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"USA Cookie: игра про печенье"}],["$","meta","12",{"name":"twitter:description","content":"Сайт нашей игры про печенье: новогодний ивент и предметы."}],["$","meta","13",{"name":"twitter:image","content":"https://slamby-xt.github.io/usa-cookie/opengraph-image"}],["$","link","14",{"rel":"icon","href":"/usa-cookie/icon.svg?icon.2tk2e2q1hdits.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$f"}},"u":"$@16","b":"JVFgfK0lsuqV7RYllxXB_"}
+d:null
+16:true
+f:300
+f:C
+15:"$undefined"
+e:"$undefined"
